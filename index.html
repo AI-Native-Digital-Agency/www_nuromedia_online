@@ -51,7 +51,9 @@ header nav{margin-left:auto}
 
 .hero .in{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(20px,2vw,32px) clamp(48px,5vw,76px)}
 .hero .txt{display:grid;gap:26px;justify-items:start}
-.hero p{font-size:clamp(18px,1.5vw,21px);max-width:44ch;color:#d3e3ef}
+.intro{display:grid;gap:14px}
+.hero p{font-size:clamp(16px,1.25vw,18px);line-height:1.6;max-width:58ch;color:#d3e3ef;hyphens:manual;text-wrap:pretty}
+.nb{white-space:nowrap}
 .stack{--l:clamp(88px,19%,116px);position:relative;padding-left:var(--l);margin-left:-28px}
 .stack img{display:block;width:100%;height:auto}
 .stack div{position:absolute;inset:0}
@@ -122,7 +124,11 @@ body:has(.legal:target) #start{display:none}
 <section class="deep hero"><div class="in">
 <div class="txt">
 <h1>Wir entwickeln und betreiben Online-Plattformen</h1>
-<p>Nuromedia Online ist ein Softwareunternehmen aus Köln. Wir liefern Technik, Infrastruktur und Inhalte für Plattformen im Internet und auf mobilen Geräten.</p>
+<div class="intro">
+<p>Die Nuromedia Online GmbH &amp; Co.&nbsp;KG ist ein Software-, Technologie- und Digitalmedienunternehmen mit Sitz in Köln, das auf die Entwicklung und den Betrieb von Online-Plattformen, <span class="nb">E-Learning</span>-Anwendungen, digitalen Spielen und individuellen Softwarelösungen sowie auf industrielle Auftragsforschung und experimentelle Entwicklung spezialisiert ist.</p>
+<p>Zu unseren Dienstleistungen zählen die Softwareentwicklung, industrielle Auftragsforschung und experimentelle Entwicklung, die Produktion digitaler Medien, die Bereitstellung technischer Infrastruktur, der Betrieb von Online-Plattformen sowie damit verbundene IT- und Technologiedienstleistungen.</p>
+<p>Wir liefern Technik, Infrastruktur und Inhalte für Plattformen im Internet und auf mobilen Geräten.</p>
+</div>
 <a class="btn" href="#kontakt">Kontakt aufnehmen</a>
 </div>
 <div class="stack"><img src="grafik/drei-ebenen.webp" width="1114" height="1346" fetchpriority="high" alt="Drei Ebenen einer Online-Plattform: ein Bildschirm mit Inhalten, darunter eine Platine als Plattform und Serverschränke als Infrastruktur"><div aria-hidden="true"><span style="top:15.9%;--x:0">Inhalte</span><span style="top:46.3%;--x:2">Plattform</span><span style="top:74.4%;--x:4">Infrastruktur</span></div></div>
