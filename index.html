@@ -6,6 +6,9 @@
 <title>Nuromedia Online</title>
 <meta name="description" content="Nuromedia Online GmbH &amp; Co. KG aus Köln entwickelt und betreibt Online-Plattformen, digitale Spiele und eLearning für Internet und mobile Geräte.">
 <link rel="canonical" href="https://www.nuromedia.online/">
+<link rel="alternate" hreflang="de" href="https://www.nuromedia.online/">
+<link rel="alternate" hreflang="en" href="https://www.nuromedia.online/en/">
+<link rel="alternate" hreflang="x-default" href="https://www.nuromedia.online/en/">
 <meta property="og:url" content="https://www.nuromedia.online/">
 <meta property="og:title" content="Nuromedia Online">
 <meta property="og:description" content="Online-Plattformen, digitale Spiele und eLearning aus Köln.">
@@ -40,6 +43,11 @@ header .in{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-
 nav{display:flex;flex-wrap:wrap;gap:0 30px}
 nav a{display:flex;align-items:center;min-height:44px;font-size:16px;text-decoration:none}
 nav a:hover{text-decoration:underline}
+header nav{margin-left:auto}
+.lang{display:flex;border:1px solid #5c8ab3;border-radius:4px;overflow:hidden}
+.lang a,.lang span{display:grid;place-items:center;min-width:46px;min-height:42px;font-size:15px;font-weight:600;text-decoration:none}
+.lang span{background:#fff;color:var(--ink)}
+.lang a:hover{background:#1f4e7c}
 
 .hero .in{display:grid;grid-template-columns:minmax(0,1.12fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center;padding-block:clamp(20px,2vw,32px) clamp(48px,5vw,76px)}
 .hero .txt{display:grid;gap:26px;justify-items:start}
@@ -94,6 +102,7 @@ body:has(.legal:target) #start{display:none}
 .flow li:last-child{padding-bottom:0}
 .flow li::before{top:6px;left:-10px}
 }
+@media(max-width:620px){header nav{order:3;width:100%;margin:0}}
 @media(max-width:480px){nav{gap:0 18px}dl div{grid-template-columns:minmax(0,1fr)}}
 @media print{header,footer,.stack{display:none}}
 </style>
@@ -103,6 +112,7 @@ body:has(.legal:target) #start{display:none}
 <header class="deep"><div class="in">
 <a class="logo" href="#start"><svg viewBox="0 0 32 28" aria-hidden="true"><path d="M16 12 32 20 16 28 0 20Z" fill="#3c8fca"/><path d="M16 0 32 8 16 16 0 8Z" fill="#fff"/></svg>Nuromedia Online</a>
 <nav aria-label="Hauptnavigation"><a href="#leistungen">Leistungen</a><a href="#unternehmen">Unternehmen</a><a href="#kontakt">Kontakt</a></nav>
+<div class="lang" role="group" aria-label="Sprache"><span aria-current="true" title="Deutsch">DE</span><a href="en/" hreflang="en" lang="en" title="English">EN</a></div>
 </div></header>
 
 <main id="start">
@@ -138,7 +148,7 @@ body:has(.legal:target) #start{display:none}
 <dl>
 <div><dt>Firma</dt><dd>Nuromedia Online GmbH &amp; Co. KG</dd></div>
 <div><dt>Sitz</dt><dd>Schaafenstr. 25, 50676 Köln</dd></div>
-<div><dt>Handelsregister</dt><dd>Amtsgericht Köln, HRA 26071</dd></div>
+<div><dt>Handelsregister</dt><dd>Amtsgericht Köln, HRA&nbsp;26071</dd></div>
 <div><dt>Komplementärin</dt><dd>Beyond Infinity GmbH, Köln</dd></div>
 </dl>
 </div></section>
@@ -157,9 +167,9 @@ body:has(.legal:target) #start{display:none}
 <h2>Kontakt</h2>
 <p>Telefon: <a href="tel:+4922195279689">+49 221 9527 9689</a><br>E-Mail: <a href="mailto:sales@nuromedia.online">sales@nuromedia.online</a></p>
 <h2>Vertreten durch</h2>
-<p>Persönlich haftende Gesellschafterin: Beyond Infinity GmbH, Köln<br>Amtsgericht Köln, HRB 115447<br>Geschäftsführer: Jens Piesk</p>
+<p>Persönlich haftende Gesellschafterin: Beyond Infinity GmbH, Köln<br>Amtsgericht Köln, HRB&nbsp;115447<br>Geschäftsführer: Jens Piesk</p>
 <h2>Registereintrag</h2>
-<p>Amtsgericht Köln, HRA 26071</p>
+<p>Amtsgericht Köln, HRA&nbsp;26071</p>
 <h2>Umsatzsteuer-Identifikationsnummer</h2>
 <p>DE261672300 (gemäß § 27a Umsatzsteuergesetz)</p>
 </div></section>
@@ -185,5 +195,9 @@ body:has(.legal:target) #start{display:none}
 </div></section>
 
 <footer class="deep"><div class="in"><span>Nuromedia Online GmbH &amp; Co. KG, Köln</span><nav aria-label="Rechtliches"><a href="#impressum">Impressum</a><a href="#datenschutz">Datenschutz</a></nav></div></footer>
+<script>
+/* Beim Sprachwechsel im selben Abschnitt bleiben, z. B. im Impressum */
+{const a=document.querySelector('.lang a'),h=a.getAttribute('href'),f=()=>a.setAttribute('href',h+location.hash);f();addEventListener('hashchange',f)}
+</script>
 </body>
 </html>
