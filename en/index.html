@@ -67,6 +67,11 @@ header nav{margin-left:auto}
 .srv{margin-top:clamp(32px,4.5vw,64px);border-bottom:1px solid var(--line)}
 .srv article{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:12px clamp(20px,4vw,56px);padding-block:clamp(26px,3vw,40px);border-top:1px solid var(--line)}
 .srv ul{list-style:none;margin:0;padding:0;color:var(--soft)}
+.wide div{grid-column:2/-1}
+.wide p{max-width:64ch}
+.wide p+p{margin-top:12px}
+.wide ul{columns:3 165px;column-gap:28px;margin-top:20px}
+.wide li{break-inside:avoid}
 
 .flow{background:var(--sky)}
 .flow ol{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -101,6 +106,7 @@ body:has(.legal:target) #start{display:none}
 .hero .in,.co .in,.contact .in{grid-template-columns:minmax(0,1fr)}
 .stack{max-width:520px;margin-left:0}
 .srv article{grid-template-columns:minmax(0,1fr)}
+.wide div{grid-column:auto}
 .srv ul{display:flex;flex-wrap:wrap;gap:0 20px}
 .flow ol{grid-template-columns:minmax(0,1fr)}
 .flow li{border-top:0;border-left:2px solid var(--ink);padding:0 0 30px 28px}
@@ -140,7 +146,8 @@ body:has(.legal:target) #start{display:none}
 <article><h3>Online platforms</h3><p>We develop, build and operate platforms based on internet and mobile technologies, and we provide the infrastructure they run on.</p><ul><li>Project management</li><li>Instant messaging</li><li>Social networks</li></ul></article>
 <article><h3>eLearning</h3><p>We develop and operate learning platforms, including their technical infrastructure, and produce game-based learning content.</p><ul><li>Learning platforms</li><li>Serious games</li><li>eLearning games</li></ul></article>
 <article><h3>Digital games</h3><p>We develop games for the internet and for mobile devices, from casual games to online games with very large numbers of players.</p><ul><li>Social gaming</li><li>Browser games and casual games</li><li>Massive multi-user online games</li></ul></article>
-<article><h3>Software and media</h3><p>We develop software and produce media.</p><ul><li>Software development</li><li>Media production</li></ul></article>
+<article class="wide"><h3>Software engineering</h3><div><p>We plan, develop and maintain custom software, from architecture through web and mobile applications to testing and delivery. We work in an agile way, in short stages with working versions at regular intervals.</p><p>In agentic engineering, AI agents take on parts of the development work, guided and reviewed by people. In AI development, we build applications that use artificial intelligence themselves, such as assistants based on large language models.</p><ul><li>Software development</li><li>Software architecture</li><li>Agile development</li><li>Web and app development</li><li>Cloud and APIs</li><li>DevOps and CI/CD</li><li>Test automation</li><li>Agentic engineering</li><li>AI development</li><li>AI agents</li><li>LLM integration</li><li>RAG and knowledge search</li></ul></div></article>
+<article class="wide"><h3>Media production</h3><div><p>We produce digital media, from a single 3D graphic through 3D animation to the finished 3D film. This includes modelling, textures, lighting, rendering and compositing.</p><p>With generative AI, we create and edit images, videos, voices, music and 3D models and combine them with traditional production.</p><ul><li>3D graphics</li><li>3D animation</li><li>3D film</li><li>Motion design</li><li>Visual effects</li><li>Real-time 3D</li><li>Virtual production</li><li>Generative AI</li><li>Text-to-image</li><li>Text-to-video</li><li>Image-to-video</li><li>Text-to-3D</li><li>AI voice and AI music</li><li>AI avatars</li><li>Digital humans</li></ul></div></article>
 <article><h3>Industrial contract research</h3><p>We carry out research on behalf of companies. We work systematically to gain new knowledge that can lead to new or significantly improved products, processes and services.</p><ul><li>Internet technologies</li><li>Mobile technologies</li><li>Software</li></ul></article>
 <article><h3>Experimental development</h3><p>We use and combine existing knowledge to develop and test new or improved products, processes and services.</p><ul><li>Prototypes and demonstrators</li><li>Pilot projects</li><li>Testing and validation</li></ul></article>
 </div></div></section>

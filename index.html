@@ -67,6 +67,11 @@ header nav{margin-left:auto}
 .srv{margin-top:clamp(32px,4.5vw,64px);border-bottom:1px solid var(--line)}
 .srv article{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr) minmax(0,3fr);gap:12px clamp(20px,4vw,56px);padding-block:clamp(26px,3vw,40px);border-top:1px solid var(--line)}
 .srv ul{list-style:none;margin:0;padding:0;color:var(--soft)}
+.wide div{grid-column:2/-1}
+.wide p{max-width:64ch}
+.wide p+p{margin-top:12px}
+.wide ul{columns:3 165px;column-gap:28px;margin-top:20px}
+.wide li{break-inside:avoid}
 
 .flow{background:var(--sky)}
 .flow ol{list-style:none;margin:clamp(40px,5vw,72px) 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr))}
@@ -101,6 +106,7 @@ body:has(.legal:target) #start{display:none}
 .hero .in,.co .in,.contact .in{grid-template-columns:minmax(0,1fr)}
 .stack{max-width:520px;margin-left:0}
 .srv article{grid-template-columns:minmax(0,1fr)}
+.wide div{grid-column:auto}
 .srv ul{display:flex;flex-wrap:wrap;gap:0 20px}
 .flow ol{grid-template-columns:minmax(0,1fr)}
 .flow li{border-top:0;border-left:2px solid var(--ink);padding:0 0 30px 28px}
@@ -140,7 +146,8 @@ body:has(.legal:target) #start{display:none}
 <article><h3>Online-Plattformen</h3><p>Wir entwickeln, erstellen und betreiben Plattformen auf Basis von Internet- und mobilen Technologien und stellen die Infrastruktur dafür bereit.</p><ul><li>Projektmanagement</li><li>Instant Messaging</li><li>Social Networks</li></ul></article>
 <article><h3>eLearning</h3><p>Wir entwickeln und betreiben Lernplattformen samt technischer Infrastruktur und produzieren spielbasierte Lerninhalte.</p><ul><li>Lernplattformen</li><li>Serious Games</li><li>eLearning Games</li></ul></article>
 <article><h3>Digitale Spiele</h3><p>Wir entwickeln Spiele für das Internet und für mobile Geräte, vom Casual Game bis zum Online-Spiel mit sehr vielen Teilnehmern.</p><ul><li>Social Gaming</li><li>Browser Games und Casual Games</li><li>Massive Multi-User Online Games</li></ul></article>
-<article><h3>Software und Medien</h3><p>Wir entwickeln Software und produzieren Medien.</p><ul><li>Softwareentwicklung</li><li>Medienproduktion</li></ul></article>
+<article class="wide"><h3>Software Engineering</h3><div><p>Wir planen, entwickeln und pflegen individuelle Software: von der Architektur über Web- und mobile Anwendungen bis zu Test und Auslieferung. Dabei arbeiten wir agil, in kurzen Etappen mit regelmäßig lauffähigen Zwischenständen.</p><p>Beim Agentic Engineering übernehmen KI-Agenten Teile der Entwicklungsarbeit, geführt und geprüft von Menschen. Im AI Development bauen wir Anwendungen, die selbst künstliche Intelligenz nutzen, zum Beispiel Assistenten auf Basis großer Sprachmodelle.</p><ul><li>Softwareentwicklung</li><li>Softwarearchitektur</li><li>Agile Development</li><li>Web- und App-Entwicklung</li><li>Cloud und APIs</li><li>DevOps und CI/CD</li><li>Testautomatisierung</li><li>Agentic Engineering</li><li>AI Development</li><li>AI Agents</li><li>LLM-Integration</li><li>RAG und Wissenssuche</li></ul></div></article>
+<article class="wide"><h3>Medienproduktion</h3><div><p>Wir produzieren digitale Medien, von der einzelnen <span class="nb">3D-Grafik</span> über die <span class="nb">3D-Animation</span> bis zum fertigen <span class="nb">3D-Film</span>. Dazu gehören Modellierung, Texturen, Licht, Rendering und Compositing.</p><p>Mit Generative AI erzeugen und bearbeiten wir Bilder, Videos, Stimmen, Musik und 3D-Modelle und verbinden sie mit der klassischen Produktion.</p><ul><li>3D-Grafik</li><li>3D-Animation</li><li>3D-Film</li><li>Motion Design</li><li>Visual Effects</li><li>Echtzeit-3D</li><li>Virtual Production</li><li>Generative AI</li><li>Text-to-Image</li><li>Text-to-Video</li><li>Image-to-Video</li><li>Text-to-3D</li><li>AI Voice und AI Music</li><li>AI Avatars</li><li>Digital Humans</li></ul></div></article>
 <article><h3>Industrielle Auftragsforschung</h3><p>Wir forschen im Auftrag von Unternehmen. Dabei gewinnen wir planmäßig neue Kenntnisse, aus denen neue oder deutlich bessere Produkte, Verfahren und Dienstleistungen entstehen können.</p><ul><li>Internettechnologien</li><li>Mobile Technologien</li><li>Software</li></ul></article>
 <article><h3>Experimentelle Entwicklung</h3><p>Wir nutzen und verbinden vorhandenes Wissen, um neue oder verbesserte Produkte, Verfahren und Dienstleistungen zu entwickeln und zu erproben.</p><ul><li>Prototypen und Demonstratoren</li><li>Pilotprojekte</li><li>Tests und Validierung</li></ul></article>
 </div></div></section>
